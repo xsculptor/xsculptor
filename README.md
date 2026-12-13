@@ -12,6 +12,13 @@ XSCULPTOR is my independent software brand where I experiment, create, and ship 
 
 I use AI as part of my development workflow to move from ideas to working products, build faster, and explore new possibilities.
 
+## PROJECTS
+
+### ClipboardBar
+A lightweight macOS menu bar app that keeps your clipboard history accessible.
+
+[View Repository](https://github.com/xsculptor/clipboardbar) · [Download v1.0.0](https://github.com/xsculptor/clipboardbar/releases/tag/v1.0.0)
+
 ---
 
 ## WHAT I BUILD
