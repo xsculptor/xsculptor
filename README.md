@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="XSCULPTOR" width="100%">
+  <img src="./Banner.png" alt="XSCULPTOR" width="100%">
 </p>
 
 # XSCULPTOR
