@@ -1,44 +1,66 @@
 # XSCULPTOR
 
-### Ideas in. Tools out.
+### IDEAS IN. TOOLS OUT.
 
-I use AI to turn ideas into useful software.
+I turn ideas into useful software through AI-assisted development.
 
-XSCULPTOR is my independent software brand, where I design, build, and release practical digital tools. From desktop applications to developer utilities and automation, I use AI-assisted development to turn ideas into real, usable products.
+XSCULPTOR is my independent software brand where I experiment, create, and ship digital tools designed to solve real problems.
+
+I use AI as part of my development workflow to move from ideas to working products, build faster, and explore new possibilities.
 
 ---
 
-### What I Build
+## WHAT I BUILD
 
-- **AI-Assisted Development** — Using AI to transform ideas into working software.
-- **Desktop Applications** — Building lightweight applications for everyday use.
-- **Developer Tools** — Creating utilities that simplify technical workflows.
-- **Automation** — Developing tools that make repetitive tasks easier.
-- **Open Source** — Sharing my tools and making them accessible to everyone.
+**01 / Desktop Applications**
 
-### Featured Project
+Lightweight software designed for everyday workflows.
 
-**[ClipboardBar](https://github.com/xsculptor/ClipboardBar)**
+**02 / Developer Tools**
+
+Practical utilities that simplify technical tasks.
+
+**03 / Automation**
+
+Tools that eliminate repetitive work and improve productivity.
+
+**04 / Open Source**
+
+Sharing useful projects and making my software accessible.
+
+---
+
+## FEATURED PROJECT
+
+### ClipboardBar
 
 A lightweight clipboard history manager for macOS.
 
-- Menu bar interface
 - Automatic clipboard history
-- Search and quick copy
-- Local storage
+- Quick search and copy
+- Menu bar integration
+- Local data storage
 
-[Download ClipboardBar v1.0.0](https://github.com/xsculptor/ClipboardBar/releases/tag/v1.0.0)
-
----
-
-### My Approach
-
-I believe great software can start with a simple idea.
-
-AI helps me experiment, develop faster, and turn concepts into working products.
-
-My focus is on building useful, accessible, and straightforward tools.
+[Explore Repository](https://github.com/xsculptor/clipboardbar) · [Download v1.0.0](https://github.com/xsculptor/clipboardbar/releases/tag/v1.0.0)
 
 ---
 
-**XSCULPTOR** · Independent AI-Assisted Software Creation
+## MY APPROACH
+
+I believe a useful product can start with a simple idea.
+
+AI is part of how I research, design, develop, test, and improve my software.
+
+My focus is simple: build practical tools, keep them accessible, and continuously improve them.
+
+---
+
+### CURRENT FOCUS
+
+Building independent software projects with AI-assisted development.
+
+---
+
+**XSCULPTOR**  
+*Independent Creator · AI-Assisted Software Development*
+
