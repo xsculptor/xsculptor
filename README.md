@@ -1,52 +1,44 @@
 # XSCULPTOR
 
-### We sculpt ideas into tools.
+### Ideas in. Tools out.
 
-Independent software developer creating practical tools, creative utilities, and useful software for everyday digital workflows.
+I use AI to turn ideas into useful software.
+
+XSCULPTOR is my independent software brand, where I design, build, and release practical digital tools. From desktop applications to developer utilities and automation, I use AI-assisted development to turn ideas into real, usable products.
 
 ---
 
-### What We Build
+### What I Build
 
-- **Desktop Applications** — Lightweight software for macOS and beyond.
-- **Developer Tools** — Utilities that simplify development workflows.
-- **Automation** — Tools that eliminate repetitive tasks.
-- **Open Source** — Useful projects built to be shared and improved.
+- **AI-Assisted Development** — Using AI to transform ideas into working software.
+- **Desktop Applications** — Building lightweight applications for everyday use.
+- **Developer Tools** — Creating utilities that simplify technical workflows.
+- **Automation** — Developing tools that make repetitive tasks easier.
+- **Open Source** — Sharing my tools and making them accessible to everyone.
 
 ### Featured Project
 
-**[ClipboardBar](https://github.com/xsculptor/clipboardbar)**
+**[ClipboardBar](https://github.com/xsculptor/ClipboardBar)**
 
 A lightweight clipboard history manager for macOS.
 
 - Menu bar interface
-- Clipboard history and search
-- Quick copy and clear history
+- Automatic clipboard history
+- Search and quick copy
 - Local storage
 
-[Download v1.0.0](https://github.com/xsculptor/clipboardbar/releases/tag/v1.0.0)
+[Download ClipboardBar v1.0.0](https://github.com/xsculptor/ClipboardBar/releases/tag/v1.0.0)
 
 ---
 
-### Our Philosophy
+### My Approach
 
-Build useful things. Keep them simple. Make them accessible.
+I believe great software can start with a simple idea.
+
+AI helps me experiment, develop faster, and turn concepts into working products.
+
+My focus is on building useful, accessible, and straightforward tools.
 
 ---
 
-**XSCULPTOR** · Independent Software & Open Source
-
-<!--
-**xsculptor/xsculptor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**XSCULPTOR** · Independent AI-Assisted Software Creation
