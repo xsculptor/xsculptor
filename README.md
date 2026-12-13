@@ -23,23 +23,17 @@ A lightweight macOS menu bar app that keeps your clipboard history accessible.
 
 ## WHAT I BUILD
 
-**01 / Desktop Applications**
+I use AI-assisted development to turn ideas into practical software products.
 
-Lightweight software designed for everyday workflows.
+My focus includes:
 
-**02 / Developer Tools**
+- Desktop Applications
+- Developer Tools
+- Automation & Productivity
+- Web Applications & SaaS
+- Open Source Projects
 
-Practical utilities that simplify technical tasks.
-
-**03 / Automation**
-
-Tools that eliminate repetitive work and improve productivity.
-
-**04 / Open Source**
-
-Sharing useful projects and making my software accessible.
-
----
+I work across different programming languages and technologies, choosing the right tools for each project rather than limiting myself to a single stack.
 
 ## FEATURED PROJECT
 
